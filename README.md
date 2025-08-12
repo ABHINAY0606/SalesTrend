@@ -21,11 +21,10 @@ Analyze monthly revenue and order volume using the **Bike Store** database.
 ## Example Output
 
 ### Monthly Revenue & Order Volume
-![Monthly Revenue and Order Volume](screenshots\Monthly Revenue & Order Volume.png)
+![Monthly Revenue and Order Volume](screenshots/Monthly Revenue & Order Volume.png)
 
 ### Top 3 Months by Revenue
-![Top 3 Months by Revenue](screenshots\top_3_months_revenue.png)
-
+![Top 3 Months by Revenue](screenshots/top_3_months_revenue.png)
 
 ## How to Run
 ```sql
